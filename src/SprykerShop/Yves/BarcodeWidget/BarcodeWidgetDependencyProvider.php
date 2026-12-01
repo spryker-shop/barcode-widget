@@ -11,12 +11,12 @@ use Spryker\Yves\Kernel\AbstractBundleDependencyProvider;
 use Spryker\Yves\Kernel\Container;
 use SprykerShop\Yves\BarcodeWidget\Dependency\Service\BarcodeWidgetToBarcodeServiceBridge;
 
+/**
+ * @deprecated Use {@link \SprykerShop\Yves\ProductBarcodeWidget\Widget\ProductBarcodeWidget} for SKU barcodes or {@link \Spryker\Service\Barcode\BarcodeServiceInterface} directly instead.
+ */
 class BarcodeWidgetDependencyProvider extends AbstractBundleDependencyProvider
 {
-    /**
-     * @var string
-     */
-    public const SERVICE_BARCODE = 'SERVICE_BARCODE';
+    public const string SERVICE_BARCODE = 'SERVICE_BARCODE';
 
     public function provideDependencies(Container $container): Container
     {

@@ -10,6 +10,9 @@ namespace SprykerShop\Yves\BarcodeWidget;
 use Spryker\Yves\Kernel\AbstractFactory;
 use SprykerShop\Yves\BarcodeWidget\Dependency\Service\BarcodeWidgetToBarcodeServiceInterface;
 
+/**
+ * @deprecated Use {@link \SprykerShop\Yves\ProductBarcodeWidget\Widget\ProductBarcodeWidget} for SKU barcodes or {@link \Spryker\Service\Barcode\BarcodeServiceInterface} directly instead.
+ */
 class BarcodeWidgetFactory extends AbstractFactory
 {
     public function getBarcodeService(): BarcodeWidgetToBarcodeServiceInterface

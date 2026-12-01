@@ -11,19 +11,15 @@ use Generated\Shared\Transfer\BarcodeResponseTransfer;
 use Spryker\Yves\Kernel\Widget\AbstractWidget;
 
 /**
+ * @deprecated Use {@link \SprykerShop\Yves\ProductBarcodeWidget\Widget\ProductBarcodeWidget} for SKU barcodes or {@link \Spryker\Service\Barcode\BarcodeServiceInterface} directly instead.
+ *
  * @method \SprykerShop\Yves\BarcodeWidget\BarcodeWidgetFactory getFactory()
  */
 class BarcodeWidget extends AbstractWidget
 {
-    /**
-     * @var string
-     */
-    protected const PARAMETER_CODE = 'code';
+    protected const string PARAMETER_CODE = 'code';
 
-    /**
-     * @var string
-     */
-    protected const PARAMETER_ENCODING = 'encoding';
+    protected const string PARAMETER_ENCODING = 'encoding';
 
     public function __construct(string $generationText, ?string $barcodeGeneratorPlugin = null)
     {
